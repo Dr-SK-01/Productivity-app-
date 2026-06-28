@@ -1,0 +1,6 @@
+{
+  "name": "TaskEase",
+  "description": "A productivity application that helps you track and organize your daily tasks with custom priorities, recurring reminders, AI-powered autonomous planning, and Google Calendar synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
